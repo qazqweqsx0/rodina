@@ -1,0 +1,94 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design and Development</title>
+<style>
+    * { box-sizing: border-box; }
+
+    body {
+        background-color: #e67e22;
+        background-image: linear-gradient(135deg, #e67e22 0%, #f39c12 50%, #f1c40f 100%);
+        background-attachment: fixed;
+        margin: 0;
+        padding: 50px 20px;
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        color: #fff;
+        font-size: 36px;
+        margin: 0 0 40px;
+        text-align: center;
+    }
+
+    .container {
+        display: grid;
+        /* auto-fit перестраивает блоки сам при сужении экрана и при зуме */
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+        gap: 20px;
+        width: 100%;
+        max-width: 1000px;   /* ровно 3 колонки на широком экране */
+    }
+
+    .box {
+        background-color: #0a121a;
+        border-radius: 10px;
+        box-shadow: 0 8px 20px rgba(0,0,0,.15);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px 20px;
+        text-align: center;
+        min-height: 320px;
+    }
+
+    .number {
+        font-size: 42px;
+        color: #f1c40f;
+        font-weight: bold;
+        line-height: 1;
+    }
+
+    .text {
+        font-size: 13px;
+        color: #bdc3c7;
+        line-height: 1.5;
+        font-style: italic;
+        margin: 15px 0;
+    }
+
+    .learn-more {
+        color: #fff;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: bold;
+        letter-spacing: .5px;
+        text-transform: uppercase;
+        border-bottom: 2px solid #f1c40f;
+        padding-bottom: 3px;
+        transition: color .2s;
+    }
+
+    .learn-more:hover { color: #f1c40f; }
+</style>
+</head>
+<body>
+    <h1>Design and Development</h1>
+
+    <div class="container">
+        <div class="box"><div class="number">01</div><div class="text">Sample text. Click to select the text box. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</div><a href="#" class="learn-more">Learn More</a></div>
+        <div class="box"><div class="number">02</div><div class="text">Sample text. Click to select the text box. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</div><a href="#" class="learn-more">Learn More</a></div>
+        <div class="box"><div class="number">03</div><div class="text">Sample text. Click to select the text box. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</div><a href="#" class="learn-more">Learn More</a></div>
+        <div class="box"><div class="number">04</div><div class="text">Sample text. Click to select the text box. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</div><a href="#" class="learn-more">Learn More</a></div>
+        <div class="box"><div class="number">05</div><div class="text">Sample text. Click to select the text box. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</div><a href="#" class="learn-more">Learn More</a></div>
+        <div class="box"><div class="number">06</div><div class="text">Sample text. Click to select the text box. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</div><a href="#" class="learn-more">Learn More</a></div>
+    </div>
+</body>
+</html>
